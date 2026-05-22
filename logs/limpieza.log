@@ -1,0 +1,14 @@
+2026-05-22 17:34:19,805 - INFO - Inicio limpieza
+2026-05-22 17:34:19,809 - INFO - Registros originales: 50
+2026-05-22 17:34:19,811 - INFO - Registros después filas vacías: 49
+2026-05-22 17:34:19,812 - INFO - Registros después duplicados: 49
+2026-05-22 17:34:19,818 - INFO - Limpieza finalizada
+2026-05-22 17:34:19,818 - INFO - Inicio formateo
+2026-05-22 17:34:19,827 - INFO - Formateo finalizado
+2026-05-22 17:34:19,827 - INFO - Inicio transformación
+2026-05-22 17:34:19,837 - INFO - Transformación finalizada
+2026-05-22 17:38:18,029 - INFO - Inicio limpieza
+2026-05-22 17:38:18,033 - INFO - Registros originales: 50
+2026-05-22 17:38:18,035 - INFO - Registros despuÃ©s eliminar vacÃ­os: 49
+2026-05-22 17:38:18,036 - INFO - Registros despuÃ©s eliminar duplicados: 49
+2026-05-22 17:38:18,042 - INFO - Limpieza finalizada
